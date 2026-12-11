@@ -251,6 +251,10 @@ export default function HomePage() {
           highlight="driveway wash"
           items={[
             {
+              title: "What are your operating hours?",
+              description: "We are open Tuesday through Saturday from 10:00 AM to 5:00 PM. We are closed on Sunday and Monday."
+            },
+            {
               title: "Where do you travel in Albuquerque?",
               description: "We serve the greater Albuquerque area directly at your residential driveway or curbside with our fully equipped van."
             },
