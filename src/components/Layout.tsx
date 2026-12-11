@@ -124,7 +124,11 @@ export default function Layout() {
                   href: "#statement-dark-panel-board-1"
                 },
                 {
-                  text: "Mon-Sat: 8:00 AM - 5:00 PM",
+                  text: "Tue-Sat: 10:00 AM - 5:00 PM",
+                  href: "#statement-dark-panel-board-1"
+                },
+                {
+                  text: "Closed Sun & Mon",
                   href: "#statement-dark-panel-board-1"
                 }
               ]
