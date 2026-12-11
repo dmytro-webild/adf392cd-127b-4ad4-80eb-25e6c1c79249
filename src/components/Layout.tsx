@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="chip" data-card="tray" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarFloatingPill
-          brand="Soggy Doggy Mobile Pet Wash  &  Training "
+          brand="Soggy Doggy Mobile Pet Wash & Training"
           navItems={[
             {
               name: "About",
@@ -16,6 +16,10 @@ export default function Layout() {
             {
               name: "Services",
               href: "#services"
+            },
+            {
+              name: "What We Do",
+              href: "#gallery"
             },
             {
               name: "Experience",
@@ -59,6 +63,10 @@ export default function Layout() {
                 {
                   text: "Services",
                   href: "#services"
+                },
+                {
+                  text: "What We Do Gallery",
+                  href: "#gallery"
                 },
                 {
                   text: "Customer Reviews",
