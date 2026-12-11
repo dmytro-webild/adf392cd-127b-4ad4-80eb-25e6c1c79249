@@ -13,13 +13,13 @@ const WHAT_WE_DO_PHOTOS = [
   {
     title: "Warm Hydro-Bath & Wash",
     description: "Soothing bath with warm water and premium pet shampoo inside our mobile van.",
-    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TDhNxLNpOui8TSTMyGvQBWrpsVDWx2T6atSSswB8FDZ5gPrNaZH8pvX7IZaP4neNDA55yTXtAu41PfALgVqoatJXHVgyfvg-Tt3tqRfxu11tZSIPFF_ggEKwgGr9Ghfh12co0W8Q=w203-h270-k-no",
+    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TDhNxLNpOui8TSTMyGvQBWrpsVDWx2T6atSSswB8FDZ5gPrNaZH8pvX7IZaP4neNDA55yTXtAu41PfALgVqoatJXHVgyfvg-Tt3tqRfxu11tZSIPFF_ggEKwgGr9Ghfh12co0W8Q=w203-h270-k-no?_wi=1",
     imageAlt: "Dog receiving warm hydro-bath inside mobile pet wash van"
   },
   {
     title: "Self-Contained Mobile Unit",
     description: "Fully equipped driveway unit with onboard warm water supply and power.",
-    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TfUNZV9MXtocSSYiPsAs1OkKD0mGBduuMdMdPHdDJoLYiMa8J4sB5iJzTUpZKP1Ei8sr3RFrsJFCpiDdFng38ifB8NmtI_XTim65xW2mrpF7HPdyPXHZnas6ill3kHH_uQAeJv=w203-h152-k-no",
+    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TfUNZV9MXtocSSYiPsAs1OkKD0mGBduuMdMdPHdDJoLYiMa8J4sB5iJzTUpZKP1Ei8sr3RFrsJFCpiDdFng38ifB8NmtI_XTim65xW2mrpF7HPdyPXHZnas6ill3kHH_uQAeJv=w203-h152-k-no?_wi=1",
     imageAlt: "Soggy Doggy mobile pet wash van parked in driveway"
   },
   {
@@ -31,37 +31,37 @@ const WHAT_WE_DO_PHOTOS = [
   {
     title: "Fluff Drying & Blowout",
     description: "Gentle low-speed dryers designed to prevent pet anxiety while fluff drying.",
-    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TMCXHQqhcI5-tnqbvQy_ou7_UOYyj22oHSN4_WPrh8iW7h4hSPDAiFjFv64m6Tv7qkq2apt_5d0OD_zybFkV5s8K9yacaZ2HCm4jfOCjSehxQUYUegzrKFD36eONe86k52l2PsIG_wa-oV=w203-h270-k-no",
+    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TMCXHQqhcI5-tnqbvQy_ou7_UOYyj22oHSN4_WPrh8iW7h4hSPDAiFjFv64m6Tv7qkq2apt_5d0OD_zybFkV5s8K9yacaZ2HCm4jfOCjSehxQUYUegzrKFD36eONe86k52l2PsIG_wa-oV=w203-h270-k-no?_wi=1",
     imageAlt: "Grooming specialist blow drying dog coat"
   },
   {
     title: "Calm 1-on-1 Grooming",
     description: "Dedicated attention with zero cages, crate waiting, or kennel stress.",
-    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6raBwUDM5j6ahKqQ004fvCSkEHzVE0A6JHL3QC3kR-aeEtd8drYgyE3oiVFHyuIrjC3mroJd_9APMR6RqYkf2gTfuvj6g6fZF7QmB3t6bTHpaxKqvTUys_bE7t-waBy4ojfFZdF92GnRc=w203-h270-k-no",
+    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6raBwUDM5j6ahKqQ004fvCSkEHzVE0A6JHL3QC3kR-aeEtd8drYgyE3oiVFHyuIrjC3mroJd_9APMR6RqYkf2gTfuvj6g6fZF7QmB3t6bTHpaxKqvTUys_bE7t-waBy4ojfFZdF92GnRc=w203-h270-k-no?_wi=1",
     imageAlt: "One-on-one gentle grooming session"
   },
   {
     title: "De-Shedding & Undercoat Brush",
     description: "Thorough coat brush-out to control shedding and keep fur healthy.",
-    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TCeSMXGwnaAgwBDV3S7xFrsCuNRo3Gu4_KZIfud8iuOYhkQGQdYNdOB5uB4EJzbaVOxf8s8jCUfWU7uLSpAfhtagnrojAiLpM67IvSXo_VyFvzovFm5ipIA8Vum9Ox-N3Gtplg_8gmCn66=w203-h270-k-no",
+    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TCeSMXGwnaAgwBDV3S7xFrsCuNRo3Gu4_KZIfud8iuOYhkQGQdYNdOB5uB4EJzbaVOxf8s8jCUfWU7uLSpAfhtagnrojAiLpM67IvSXo_VyFvzovFm5ipIA8Vum9Ox-N3Gtplg_8gmCn66=w203-h270-k-no?_wi=1",
     imageAlt: "Dog coat de-shedding treatment in progress"
   },
   {
     title: "Nail Trimming & Ear Cleaning",
     description: "Hygienic maintenance including nail clip, file, and ear flushing.",
-    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SKB-vcpMvOZBxuz5NaO46q3mN6y0xVe1-UCnGECdKS3VlLDnQM9DsdSJbZM93mY0hf3cp5Y6uC1wUKmRRS_JuSzvZy32v4jYpN6WnoaNY_0my6cZ1LRNpnOU77E1CCNSrLm2QKKuYQCn0=w203-h270-k-no",
+    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SKB-vcpMvOZBxuz5NaO46q3mN6y0xVe1-UCnGECdKS3VlLDnQM9DsdSJbZM93mY0hf3cp5Y6uC1wUKmRRS_JuSzvZy32v4jYpN6WnoaNY_0my6cZ1LRNpnOU77E1CCNSrLm2QKKuYQCn0=w203-h270-k-no?_wi=1",
     imageAlt: "Nail trimming and gentle ear care"
   },
   {
     title: "Puppy Wash & Positive Training",
     description: "Patient introduction to baths and grooming tools for young puppies.",
-    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SmX5LiKHpBhhXr7yIKOzw8pNAHM5lTlB4w7ern5qyRH1nIFyec_xPQg7o-AeOdxRm_ojuCqgIfjnscpOo15UBboTYFrn1Wva18DkgDKh-1MuGaTMgY_xhUixxH9OQeLL2TfGksb7DNTMKL=w203-h270-k-no",
+    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SmX5LiKHpBhhXr7yIKOzw8pNAHM5lTlB4w7ern5qyRH1nIFyec_xPQg7o-AeOdxRm_ojuCqgIfjnscpOo15UBboTYFrn1Wva18DkgDKh-1MuGaTMgY_xhUixxH9OQeLL2TfGksb7DNTMKL=w203-h270-k-no?_wi=1",
     imageAlt: "Puppy wash and positive introduction"
   },
   {
     title: "Fresh & Happy Driveway Finish",
     description: "Clean, fresh-smelling dog returned right to your doorstep.",
-    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QJoC9XVABJoN1v5Ob-YB7Ao85yjksZoxh7QZ-IG2mBWpsgNF7AkeLullykNXKDJ2mTrfkODGDP6z4-JCdQHZGqKmnjvrlcnb0uGmzD4j527K7Kd_O0ahRE057sBcvj2JIW90QF-A=w203-h134-k-no",
+    imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QJoC9XVABJoN1v5Ob-YB7Ao85yjksZoxh7QZ-IG2mBWpsgNF7AkeLullykNXKDJ2mTrfkODGDP6z4-JCdQHZGqKmnjvrlcnb0uGmzD4j527K7Kd_O0ahRE057sBcvj2JIW90QF-A=w203-h134-k-no?_wi=1",
     imageAlt: "Happy groomed dog at home"
   }
 ];
@@ -85,7 +85,7 @@ export default function HomePage() {
             text: "Call +15055966798",
             href: "tel:+15055966798"
           }}
-          imageSrc="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TfUNZV9MXtocSSYiPsAs1OkKD0mGBduuMdMdPHdDJoLYiMa8J4sB5iJzTUpZKP1Ei8sr3RFrsJFCpiDdFng38ifB8NmtI_XTim65xW2mrpF7HPdyPXHZnas6ill3kHH_uQAeJv=w203-h152-k-no"
+          imageSrc="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TfUNZV9MXtocSSYiPsAs1OkKD0mGBduuMdMdPHdDJoLYiMa8J4sB5iJzTUpZKP1Ei8sr3RFrsJFCpiDdFng38ifB8NmtI_XTim65xW2mrpF7HPdyPXHZnas6ill3kHH_uQAeJv=w203-h152-k-no?_wi=2"
           imageAlt="Soggy Doggy mobile pet wash van in driveway"
           introDelay={1.2}
           kpis={[
@@ -173,7 +173,7 @@ export default function HomePage() {
             {
               title: "De-shedding coat treatment",
               description: "Undercoat blowout and deep brush-out to dramatically cut down home hair.",
-              imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TDhNxLNpOui8TSTMyGvQBWrpsVDWx2T6atSSswB8FDZ5gPrNaZH8pvX7IZaP4neNDA55yTXtAu41PfALgVqoatJXHVgyfvg-Tt3tqRfxu11tZSIPFF_ggEKwgGr9Ghfh12co0W8Q=w203-h270-k-no",
+              imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TDhNxLNpOui8TSTMyGvQBWrpsVDWx2T6atSSswB8FDZ5gPrNaZH8pvX7IZaP4neNDA55yTXtAu41PfALgVqoatJXHVgyfvg-Tt3tqRfxu11tZSIPFF_ggEKwgGr9Ghfh12co0W8Q=w203-h270-k-no?_wi=2",
               imageAlt: "Warm hydro-bath session"
             },
             {
@@ -197,7 +197,7 @@ export default function HomePage() {
             {
               title: "Positive puppy introductions",
               description: "Low-speed drying and quiet bath steps to help young dogs feel comfortable.",
-              imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TMCXHQqhcI5-tnqbvQy_ou7_UOYyj22oHSN4_WPrh8iW7h4hSPDAiFjFv64m6Tv7qkq2apt_5d0OD_zybFkV5s8K9yacaZ2HCm4jfOCjSehxQUYUegzrKFD36eONe86k52l2PsIG_wa-oV=w203-h270-k-no",
+              imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TMCXHQqhcI5-tnqbvQy_ou7_UOYyj22oHSN4_WPrh8iW7h4hSPDAiFjFv64m6Tv7qkq2apt_5d0OD_zybFkV5s8K9yacaZ2HCm4jfOCjSehxQUYUegzrKFD36eONe86k52l2PsIG_wa-oV=w203-h270-k-no?_wi=2",
               imageAlt: "Blowout and drying session"
             },
             {
@@ -254,7 +254,7 @@ export default function HomePage() {
               quote: "The best experience ever! My dog was so calm after getting washed right outside our front door.",
               name: "Andre Walsh",
               role: "Dog owner in Albuquerque",
-              imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6raBwUDM5j6ahKqQ004fvCSkEHzVE0A6JHL3QC3kR-aeEtd8drYgyE3oiVFHyuIrjC3mroJd_9APMR6RqYkf2gTfuvj6g6fZF7QmB3t6bTHpaxKqvTUys_bE7t-waBy4ojfFZdF92GnRc=w203-h270-k-no",
+              imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6raBwUDM5j6ahKqQ004fvCSkEHzVE0A6JHL3QC3kR-aeEtd8drYgyE3oiVFHyuIrjC3mroJd_9APMR6RqYkf2gTfuvj6g6fZF7QmB3t6bTHpaxKqvTUys_bE7t-waBy4ojfFZdF92GnRc=w203-h270-k-no?_wi=2",
               stats: [
                 {
                   label: "Driveway visits",
@@ -271,7 +271,7 @@ export default function HomePage() {
               quote: "Convenience is key and Soggy Doggy delivers perfectly every single time. Clean van and gentle groomers.",
               name: "Chloe Shaw",
               role: "Pet parent in Albuquerque",
-              imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TCeSMXGwnaAgwBDV3S7xFrsCuNRo3Gu4_KZIfud8iuOYhkQGQdYNdOB5uB4EJzbaVOxf8s8jCUfWU7uLSpAfhtagnrojAiLpM67IvSXo_VyFvzovFm5ipIA8Vum9Ox-N3Gtplg_8gmCn66=w203-h270-k-no",
+              imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TCeSMXGwnaAgwBDV3S7xFrsCuNRo3Gu4_KZIfud8iuOYhkQGQdYNdOB5uB4EJzbaVOxf8s8jCUfWU7uLSpAfhtagnrojAiLpM67IvSXo_VyFvzovFm5ipIA8Vum9Ox-N3Gtplg_8gmCn66=w203-h270-k-no?_wi=2",
               stats: [
                 {
                   label: "Service style",
@@ -288,7 +288,7 @@ export default function HomePage() {
               quote: "So professional and gentle with my nervous rescue dog. No car anxiety or crate waiting at all.",
               name: "Jordan Coleman",
               role: "Rescue dog owner",
-              imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SKB-vcpMvOZBxuz5NaO46q3mN6y0xVe1-UCnGECdKS3VlLDnQM9DsdSJbZM93mY0hf3cp5Y6uC1wUKmRRS_JuSzvZy32v4jYpN6WnoaNY_0my6cZ1LRNpnOU77E1CCNSrLm2QKKuYQCn0=w203-h270-k-no",
+              imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SKB-vcpMvOZBxuz5NaO46q3mN6y0xVe1-UCnGECdKS3VlLDnQM9DsdSJbZM93mY0hf3cp5Y6uC1wUKmRRS_JuSzvZy32v4jYpN6WnoaNY_0my6cZ1LRNpnOU77E1CCNSrLm2QKKuYQCn0=w203-h270-k-no?_wi=2",
               stats: [
                 {
                   label: "Crate time",
@@ -343,7 +343,7 @@ export default function HomePage() {
               text: "Call +15055966798",
               href: "tel:+15055966798"
             },
-            imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SmX5LiKHpBhhXr7yIKOzw8pNAHM5lTlB4w7ern5qyRH1nIFyec_xPQg7o-AeOdxRm_ojuCqgIfjnscpOo15UBboTYFrn1Wva18DkgDKh-1MuGaTMgY_xhUixxH9OQeLL2TfGksb7DNTMKL=w203-h270-k-no",
+            imageSrc: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SmX5LiKHpBhhXr7yIKOzw8pNAHM5lTlB4w7ern5qyRH1nIFyec_xPQg7o-AeOdxRm_ojuCqgIfjnscpOo15UBboTYFrn1Wva18DkgDKh-1MuGaTMgY_xhUixxH9OQeLL2TfGksb7DNTMKL=w203-h270-k-no?_wi=2",
             imageAlt: "Soggy Doggy grooming team member"
           }}
         />
@@ -360,7 +360,7 @@ export default function HomePage() {
             text: "Email us",
             href: "mailto:info@soggydoggymobile.com"
           }}
-          imageSrc="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QJoC9XVABJoN1v5Ob-YB7Ao85yjksZoxh7QZ-IG2mBWpsgNF7AkeLullykNXKDJ2mTrfkODGDP6z4-JCdQHZGqKmnjvrlcnb0uGmzD4j527K7Kd_O0ahRE057sBcvj2JIW90QF-A=w203-h134-k-no"
+          imageSrc="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QJoC9XVABJoN1v5Ob-YB7Ao85yjksZoxh7QZ-IG2mBWpsgNF7AkeLullykNXKDJ2mTrfkODGDP6z4-JCdQHZGqKmnjvrlcnb0uGmzD4j527K7Kd_O0ahRE057sBcvj2JIW90QF-A=w203-h134-k-no?_wi=2"
           imageAlt="Mobile pet wash driveway session"
         />
       </div>
