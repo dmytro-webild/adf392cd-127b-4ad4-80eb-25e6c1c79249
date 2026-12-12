@@ -85,7 +85,7 @@ export default function HomePage() {
             text: "Call +15055966798",
             href: "tel:+15055966798"
           }}
-          imageSrc="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TfUNZV9MXtocSSYiPsAs1OkKD0mGBduuMdMdPHdDJoLYiMa8J4sB5iJzTUpZKP1Ei8sr3RFrsJFCpiDdFng38ifB8NmtI_XTim65xW2mrpF7HPdyPXHZnas6ill3kHH_uQAeJv=w203-h152-k-no?_wi=2"
+          imageSrc="https://images.pexels.com/photos/1436139/pexels-photo-1436139.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=1436139"
           imageAlt="Soggy Doggy mobile pet wash van in driveway"
           introDelay={1.2}
           kpis={[
